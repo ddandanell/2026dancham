@@ -1,0 +1,22 @@
+{
+  "name": "DanCham — Danish-Indonesian Business Chamber",
+  "short_name": "DanCham",
+  "description": "DanCham connects Danish innovation with Indonesian opportunity. 40+ years of business networking between Denmark and Indonesia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1F3C",
+  "theme_color": "#0F1F3C",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
